@@ -1,0 +1,4 @@
+s=input("Enter a string: ")
+for i in s:
+    if i in('a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'):
+        print(i)
